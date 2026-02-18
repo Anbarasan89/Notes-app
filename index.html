@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Notes App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="notification" class="notification"></div>
+
+<!-- HOME PAGE -->
+<div id="homePage" class="page active">
+  <div class="top-bar">
+    <div></div>
+    <div class="right-buttons">
+      <button id="viewNotesBtn">My Notes</button>
+    </div>
+  </div>
+
+  <h1>Create Note</h1>
+
+  <input type="text" id="noteTitleInput" placeholder="Enter note title">
+  <textarea id="noteInput" placeholder="Write your note..."></textarea>
+  <button id="saveBtn" class="primary">Save Note</button>
+</div>
+
+<!-- MY NOTES -->
+<div id="notesPage" class="page">
+  <div class="top-bar">
+    <button id="backFromNotes">⬅ Back</button>
+    <div class="right-buttons">
+      <button id="viewTrashBtn">Recycle Bin</button>
+    </div>
+  </div>
+
+  <h1>My Notes</h1>
+  <div id="notesContainer" class="grid"></div>
+</div>
+
+<!-- NOTE VIEW PAGE -->
+<div id="noteViewPage" class="page">
+  <div class="top-bar">
+    <button id="backFromView">⬅ Back</button>
+    <div class="right-buttons">
+      <button id="editNoteBtn">Edit</button>
+      <button id="deleteNoteBtn" class="danger">Delete</button>
+    </div>
+  </div>
+
+  <div class="note-layout">
+    <div class="note-body">
+      <input type="text" id="viewTitle" disabled>
+      <textarea id="viewContent" disabled></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- RECYCLE BIN -->
+<div id="trashPage" class="page">
+  <div class="top-bar">
+    <button id="backFromTrash">⬅ Back</button>
+    <div></div>
+  </div>
+
+  <h1>Recycle Bin</h1>
+  <div id="trashContainer" class="grid"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
